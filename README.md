@@ -37,6 +37,8 @@ Check IP solves this by providing:
 - **Live Demo:** [https://checkip.curzy.my.id](https://checkip.curzy.my.id)
 - **Design Style:** Terminal Dark (#0a0a0a) with Neon Green Accent (#00ff88)
 
+![Check IP Dashboard Preview](public/dashboard.png)
+
 ---
 
 ## 🛠️ Tech Stack & Reasons (Mengapa Memakai Tech Stack Ini)
