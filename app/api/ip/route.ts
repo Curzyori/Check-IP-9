@@ -90,9 +90,13 @@ async function fetchFromIpApiCom(clientIp: string): Promise<IPData> {
 }
 
 export async function GET(request: NextRequest) {
-  const clientIp = getClientIp(request);
+  const { searchParams } = new URL(request.url);
+  const queryIp = searchParams.get('ip')?.trim();
+
+  // If a specific IP is provided via ?ip=, use it; otherwise detect client IP
+  const clientIp = queryIp || getClientIp(request);
   
-  console.log(`Detected Client IP: ${clientIp || 'Localhost/Server'}`);
+  console.log(`Fetching IP data for: ${clientIp || 'Localhost/Server (auto-detect)'}`);
 
   // Layer 1: ipapi.co
   try {

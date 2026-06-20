@@ -1,108 +1,89 @@
-# Check IP — Know Your IP, Instantly.
+<p align="center">
+  <img src="public/dashboard.png" alt="Check IP Banner" width="100%"/>
+</p>
 
-Check IP is a very fast, simple, and beautiful web tool to check your public IP address. It instantly shows your IP, location (city, region, country), ISP (Internet Service Provider), and timezone.
+<h1 align="center">Check IP</h1>
+<p align="center">
+  <strong>Fast, simple, and beautiful public IP lookup tool</strong>
+</p>
 
-Aplikasi web Check IP ini sangat cepat, simpel, dan indah untuk mengecek IP address publik kamu. Aplikasi ini langsung menampilkan IP, lokasi (kota, wilayah, negara), ISP, dan zona waktu.
+<p align="center">
+  <a href="https://checkip.curzy.dev/"><strong>🌐 Live Deploy</strong></a>
+</p>
 
----
+<div align="center">
 
-## 🎯 Problem
-Sometimes, we need to check our public IP address or location quickly. However, most IP checker websites are:
-- ❌ **Very slow** to load.
-- ❌ **Full of ads** (banyak iklan mengganggu).
-- ❌ **Complicated** and hard to read.
-- ❌ **Tracking** your data.
+[![Stars](https://img.shields.io/github/stars/Curzyori/check-ip?style=for-the-badge&color=blue)](https://github.com/Curzyori/check-ip/stargazers)
+[![Forks](https://img.shields.io/github/forks/Curzyori/check-ip?style=for-the-badge&color=blue)](https://github.com/Curzyori/check-ip/network/members)
+[![License](https://img.shields.io/badge/License-MIT-gold?style=for-the-badge)](LICENSE)
+[![Platform](https://img.shields.io/badge/Platform-Web-black?style=for-the-badge)](#)
 
-## 🚀 Solution
-Check IP solves this by providing:
-- ✅ **Super fast loading** (sangat cepat).
-- ✅ **Ad-free** (tanpa iklan).
-- ✅ **Minimalist & Clean Terminal Design** (tampilan minimalis ala hacker/terminal).
-- ✅ **Secure proxy API** (aman, IP diproses lewat server-side Next.js).
+</div>
 
----
-
-## ✨ Features
-- **Auto IP Detection:** Instantly detects your IP when the page loads (Otomatis mendeteksi IP saat halaman dibuka).
-- **Details Info Grid:** Shows Country (with flag emoji), City, Region, ISP / Org, Timezone, and IP Version.
-- **Easy Copy IP:** Copy your IP address to clipboard in one click with a nice animated confirmation.
-- **Animated Refresh:** Refresh your IP details anytime with a smooth spinning animation.
-- **Beautiful Loading Skeleton:** Nice skeleton placeholders while fetching data.
-- **Error Handling:** Shows a clear error state with a "Try Again" button if you lose internet.
-- **100% Responsive:** Looks great on mobile phones, tablets, and desktops.
+<p align="center">
+  <a href="#-why-check-ip">Why This</a> ·
+  <a href="#-key-features">Features</a> ·
+  <a href="#-quick-start">Quick Start</a>
+</p>
 
 ---
 
-## 🖼️ Demo & Preview
-- **Live Demo:** [https://checkip.curzy.my.id](https://checkip.curzy.my.id)
-- **Design Style:** Terminal Dark (#0a0a0a) with Neon Green Accent (#00ff88)
+## 🕒 Why Check IP?
 
-![Check IP Dashboard Preview](public/dashboard.png)
+Most IP check tools are cluttered with ads and confusing layouts. Check IP focuses on speed and aesthetics, providing a high-performance interface to get your public IP details or query any specific IP address instantly.
 
 ---
 
-## 🛠️ Tech Stack & Reasons (Mengapa Memakai Tech Stack Ini)
-- **Next.js 14 (App Router) & TypeScript** — Chosen because it is super fast, handles SEO easily, and lets us build secure API routes on the server side (agar API key/origin tersembunyi).
-- **Tailwind CSS** — Allows us to build beautiful, responsive, and consistent dark-mode design systems very quickly without writing raw CSS.
-- **Lucide React** — For clean, lightweight, and modern terminal-like icons.
-- **ipapi.co API** — A reliable, fast, and free API to get detailed IP geolocation data without needing complex setups.
+## 🎯 Key Features
+
+| Feature | Status | Description |
+| :--- | :---: | :--- |
+| **Self IP Discovery** | ✅ | Instantly detects and displays your current public IP address. |
+| **Global IP Search** | ✅ | Search for any public IP to retrieve detailed geopolitical data. |
+| **Deep Metrics** | ✅ | Provides City, Region, Country, ISP, and Timezone information. |
+| **Ultra-Fast UI** | ✅ | Built with Next.js for sub-second response times and a clean layout. |
 
 ---
 
-## 🚀 Getting Started (Cara Menjalankan di Lokal)
+## 🛠 Tech Stack
 
-Follow these simple steps to run this project on your computer:
+- **Framework:** Next.js (App Router)
+- **Styling:** Tailwind CSS
+- **API Integration:** Public IP Geo-location APIs
+- **Icons:** Lucide React
 
-### 1. Clone this repository
+---
+
+## 🚀 Quick Start
+
+### Live Deploy
+Visit **[checkip.curzy.dev](https://checkip.curzy.dev/)** to check your IP now.
+
+### Local Setup
+
 ```bash
-git clone https://github.com/Curzyori/Check-IP-9.git
-cd Check-IP-9
-```
+# Clone the repository
+git clone https://github.com/Curzyori/check-ip.git
+cd check-ip
 
-### 2. Install all dependencies (Install package pendukung)
-```bash
+# Install dependencies
 npm install
-```
 
-### 3. Run the development server (Jalankan server lokal)
-```bash
+# Start development server
 npm run dev
 ```
 
-### 4. Open in your browser
-Open your browser and go to [http://localhost:3000](http://localhost:3000) to see the app!
-
 ---
 
-## 📖 How to Use (Cara Menggunakan)
-1. Just open the website! Your IP details will load automatically.
-2. Click **"Copy IP"** button (green button) to copy your IP. The button will change to **"Copied!"** for 2 seconds.
-3. Click **"Refresh"** button to load your IP details again.
-4. If you have no internet, you will see a **"Connection Failed"** card. Just click **"Try Again"** once your internet is back.
+## 🖼️ Preview
 
----
-
-## 🛠️ Configuration
-This project uses zero configuration! It works out-of-the-box (langsung jalan tanpa ribet setup database atau API key).
-
----
-
-## 🗺️ Roadmap (Rencana Masa Depan)
-- [ ] Add custom IP search (bisa cari informasi IP milik orang lain).
-- [ ] Light mode toggle (opsi tema terang).
-- [ ] Export IP details as a JSON or TXT file (bisa download info IP).
+<p align="center">
+  <img src="public/dashboard.png" alt="Check IP Dashboard" width="80%"/>
+</p>
 
 ---
 
 ## 📄 License
-This project is open-source and licensed under the **MIT License**.
+This project is released under the **MIT License** — see [LICENSE](LICENSE) for full text.
 
----
-
-## ✍️ Credits & Contact
-- **Developer:** Curzy
-- **Website:** [curzy.my.id](https://curzy.my.id/)
-- **GitHub:** [@Curzyori](https://github.com/Curzyori)
-
----
-*If you like this project, please give it a ⭐ on GitHub! Terima kasih!*
+<sub>Built with passion as the 9th Project of the 50 Projects Challenge by **@curzyori**</sub>
